@@ -1,0 +1,19 @@
+# Compiled files
+*.out
+*.o
+*.exe
+
+# Assembly listings
+*.lst
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
